@@ -28,6 +28,8 @@ In the settings page, find the API URL field.
 Enter the Agora Invoicing API URL that you’ll be using to fetch data for your invoices and pricing details.
 Save the settings by clicking the Save Changes button.
 
+![Screenshot 2025-01-15 164413](https://github.com/user-attachments/assets/6216b90a-c2d2-4b44-a700-22300cf8d73d)
+
 ## Usage 
 Here’s how to use the Agora Invoicing WordPress Plugin once it’s installed and configured.
 
@@ -36,3 +38,15 @@ Use the provided shortcode to display Pricing data on your pages or posts.
 For example:
 [fhai group=1 country=US]
 This will display all invoices for group 1 in the US.
+
+| Parameter  | Description                                 | Example              | Notes                                      |
+|------------|---------------------------------------------|----------------------|--------------------------------------------|
+| `fhai`     | The shortcode used for fetching and displaying product information based on specific filters. | `[fhai group=1 country=US]` | Ensure the shortcode is correctly placed in the WordPress editor. |
+| `group`    | Identifies the product group to be shown in the output. Each group represents a different category or set of products. | `group=1`            | Group `1` might refer to a specific category. |
+| `country`  | Limits the displayed products to those available in the specified country. | `country=US`         | "US" stands for Default Country. This helps in regional customization. |
+
+
+
+
+
+

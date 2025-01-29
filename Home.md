@@ -25,10 +25,11 @@ You’ll see configuration option.
 
 ### Step 2: Set API URL
 In the settings page, find the API URL field.
-Enter the Agora Invoicing API URL that you’ll be using to fetch data for your invoices and pricing details.
-Save the settings by clicking the Save Changes button.
+* Enter the Agora Invoicing API URL that you’ll be using to fetch data for your invoices and pricing details.
+ Save the settings by clicking the Save Changes button.
+* Add Custom Contact url for the Custom Sales button.
 
-![Screenshot 2025-01-15 164413](https://github.com/user-attachments/assets/6216b90a-c2d2-4b44-a700-22300cf8d73d)
+![Screenshot 2025-01-29 105524](https://github.com/user-attachments/assets/e3eaae62-d376-4e58-814f-fbc4e3da1f86)
 
 ## Usage 
 Here’s how to use the Agora Invoicing WordPress Plugin once it’s installed and configured.

@@ -1,4 +1,4 @@
-# Welcome to the Faveo-Invoicing-Wordpress-Plugin wiki!
+# Welcome to the Faveo-Invoicing-WordPress-Plugin Wiki!
 
 ## How to install
 Follow these steps to install the Faveo Invoicing WordPress Plugin:
@@ -25,7 +25,7 @@ You’ll see configuration option.
 
 ### Step 2: Set API URL
 In the settings page, find the API URL field.
-* Enter the Faveo Invoicing API URL that you’ll be using to fetch data for your invoices and pricing details.
+* Enter the Faveo Invoicing API URL that you’ll be using to fetch data for your Pricing plans based on the user's IP address.
  Save the settings by clicking the Save Changes button.
 * Add Custom Contact url for the Custom Sales button.
 
@@ -37,14 +37,13 @@ Here’s how to use the Faveo Invoicing WordPress Plugin once it’s installed a
 ### Displaying Pricing
 Use the provided shortcode to display Pricing data on your pages or posts.
 For example:
-[fhai group=1 country=US]
-This will display all invoices for group 1 in the US.
+[fhai group=1]
+This will display all Pricing plans for group 1 based on the user's IP address
 
 | Parameter  | Description                                 | Example              | Notes                                      |
 |------------|---------------------------------------------|----------------------|--------------------------------------------|
-| `fhai`     | The shortcode used for fetching and displaying product information based on specific filters. | `[fhai group=1 country=US]` | Ensure the shortcode is correctly placed in the WordPress editor. |
+| `fhai`     | The shortcode used for fetching and displaying product information based on specific filters. | `[fhai group=1]` | Ensure the shortcode is correctly placed in the WordPress editor. |
 | `group`    | Identifies the product group to be shown in the output. Each group represents a different category or set of products. | `group=1`            | Group `1` might refer to a specific category. |
-| `country`  | Limits the displayed products to those available in the specified country. | `country=US`         | "US" stands for Default Country. This helps in regional customization. |
 
 
 
